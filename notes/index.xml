@@ -9,6 +9,13 @@
     <atom:link href="https://vimerzhao.top/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
+      <link>https://vimerzhao.top/notes/2026-12-14-161824/</link>
+      <pubDate>Mon, 14 Dec 2026 16:18:24 +0800</pubDate>
+      <guid>https://vimerzhao.top/notes/2026-12-14-161824/</guid>
+      <description>&lt;p&gt;最近在用AI开发一个需求，和前一段时间的需求非常有类似（复杂工程里面的复杂UI交互），正好上个周末刷到有人发的来自冯骥的一段话，我引用部分如下：&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;风暴到岸之前，落到每个个体，先说几句暴论：&#xA;1、真正稀缺的是前沿的模型（SOTA AI）及其背后的算力，而不是“人如何使用AI”的能力。&#xA;2、在绝大多数常规任务上，谁用SOTA AI输出，都不会有显著差异。因为厉害的是AI，不是许愿敲回车的我。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;我觉得和我的实际体感有一些出入，所以这里做一个简要的记录，过一段时间再回来看。&#xA;按照他的说法，只要SOTA AI强到一定的程度，人的输入和使用方式是不会有明显的，但我感觉这是不是“屁股决定脑袋”的现象？他是一个更开放工作的统筹者，所以不会关注细节。&lt;/p&gt;&#xA;&lt;p&gt;我作为一个一线的执行者，实际的体感是：在一个足够复杂的系统里面，人对于术语的定义、对于从代码到需求描述的一致性的保证，将会最终影响 AI 的输出效果。如果表述有模糊或者歧义，那么 AI 可能认为有 N 个正确的路径，但实际上很多都是错的。&lt;/p&gt;&#xA;&lt;p&gt;所以，如何保证正确的、一致的、贯穿始终的工程化描述依然是一件非常重要的事情。&lt;/p&gt;&#xA;&lt;p&gt;冯骥原文：https://weibo.com/6603744955/5375328589448230&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://vimerzhao.top/notes/2026-11-07-231629/</link>
       <pubDate>Sat, 07 Nov 2026 23:16:29 +0800</pubDate>
       <guid>https://vimerzhao.top/notes/2026-11-07-231629/</guid>
