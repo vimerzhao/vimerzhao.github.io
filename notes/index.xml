@@ -9,6 +9,13 @@
     <atom:link href="https://vimerzhao.top/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
+      <link>https://vimerzhao.top/notes/2026-12-15-201521/</link>
+      <pubDate>Tue, 15 Dec 2026 20:15:21 +0800</pubDate>
+      <guid>https://vimerzhao.top/notes/2026-12-15-201521/</guid>
+      <description>&lt;p&gt;接上一个想法，国内的公众号还是补充了一些官方文档不会写的信息，也就是这个团队的背景。&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Skydive 的负责人叫 Ari Weinstein，在苹果圈也是个赫赫有名的人物。&#xA;十多年前，他和搭档ConradKramer 做了一个iOS自动化App Workflow，能把手机上的一连串操作串起来一键执行。&#xA;2017年苹果把Workflow连人带产品一起收购，成为了今天iPhone和Mac上的「快捷指令」。&lt;/p&gt;&#xA;&lt;p&gt;后来两人先后离开苹果，2023年8月，他们拉上在苹果做了近十年 Safari、信息和FaceTime 的老同事Kim Beverett，三个人一起创立了SoftwareApplications Inc.， 做一个叫 Sky 的Mac 应用。&lt;/p&gt;&#xA;&lt;p&gt;Sky悬浮在桌面上，能看懂屏幕上的内容，再替你在各个App之间动手。整个团队只有12个人，一共融了650万美元，Altman是其中一个LP。&lt;/p&gt;&#xA;&lt;p&gt;结果Sky还没正式上线，2025年10月的时候，OpenAI就把整个团队买了下来。Ari现在负责OpenAl 的 Frontier Interfaces 团队,14 个月后交出了 Skydive。&lt;/p&gt;&#xA;&lt;p&gt;到今天，在Mac上，Siri要操作第三方App仍然得等开发者一个个接入AppIntents。而Skydive，完全舍弃了苹果的桎梏。&lt;/p&gt;&#xA;&lt;p&gt;摘自: &lt;a href=&#34;https://mp.weixin.qq.com/s/4hpU59oz57Ujgbs3chRA1w&#34;&gt;https://mp.weixin.qq.com/s/4hpU59oz57Ujgbs3chRA1w&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;我觉得至少有两点启示：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;首先，目前大模型创业的小团队，其最佳的归宿是不是被巨头收购？比如我们半年前关注了一个叫 &lt;a href=&#34;https://www.heyclicky.com/&#34;&gt;HeyClicky&lt;/a&gt; 的项目，其本质就是利用 GPT Live Voice的全双工语音能力和 Codex CLI 开源部分，加上CUA实现了电脑操作，功能和SkyDive几乎完全一样。Skydive一出来，这个项目看起来就完全没有任何必要了。&lt;/li&gt;&#xA;&lt;li&gt;其次，目前有很多 ** AI取代程序员 ** 的观点，但从这个产品来看，在很多垂直领域的场景，仍然需要 &lt;strong&gt;少量的、有长期经验的、兼具产品嗅觉和工程能力的&lt;/strong&gt; 程序员来打磨产品。&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://vimerzhao.top/notes/2026-12-15-163017/</link>
       <pubDate>Tue, 15 Dec 2026 16:30:17 +0800</pubDate>
       <guid>https://vimerzhao.top/notes/2026-12-15-163017/</guid>
