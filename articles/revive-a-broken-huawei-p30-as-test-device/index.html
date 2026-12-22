@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html class="no-js" lang="zh-cn">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>把一台摔坏的手机改造成测试机 - 赵裕的博客</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="write by ai 起因 手里有一台华为 P30，很久之前摔过一次，摔得很彻底：屏幕内外屏全碎，玻璃渣掉了一地。 买了一个屏幕总成，自己拆机把屏幕换了。换完之后屏幕正常了，但发现 WLAN 和蓝牙都打不开。 我当时的判断是：摔的时候">
+		<meta property="og:title" content="把一台摔坏的手机改造成测试机" />
+<meta property="og:description" content="write by ai 起因 手里有一台华为 P30，很久之前摔过一次，摔得很彻底：屏幕内外屏全碎，玻璃渣掉了一地。 买了一个屏幕总成，自己拆机把屏幕换了。换完之后屏幕正常了，但发现 WLAN 和蓝牙都打不开。 我当时的判断是：摔的时候" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://vimerzhao.top/articles/revive-a-broken-huawei-p30-as-test-device/" /><meta property="article:section" content="articles" />
+<meta property="article:published_time" content="2026-12-22T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T17:23:41+08:00" />
+
+		<meta name="twitter:card" content="summary"/><meta name="twitter:title" content="把一台摔坏的手机改造成测试机"/>
+<meta name="twitter:description" content="write by ai 起因 手里有一台华为 P30，很久之前摔过一次，摔得很彻底：屏幕内外屏全碎，玻璃渣掉了一地。 买了一个屏幕总成，自己拆机把屏幕换了。换完之后屏幕正常了，但发现 WLAN 和蓝牙都打不开。 我当时的判断是：摔的时候"/>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/notes.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="赵裕的博客" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">赵裕的博客</div>
+					<div class="logo__tagline">恒无欲也，以观其妙；恒有欲也，以观其徼。</div>
+				</div>
+		</a>
+	</div>
+		
+<nav class="menu">
+	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
+		<span class="menu__btn-title" tabindex="-1">菜单</span>
+	</button>
+	<ul class="menu__list">
+		<li class="menu__item">
+			<a class="menu__link" href="/">
+				
+				<span class="menu__text">首页</span>
+				
+			</a>
+		</li>
+		<li class="menu__item menu__item--active">
+			<a class="menu__link" href="/articles/">
+				
+				<span class="menu__text">文章</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/notes/">
+				
+				<span class="menu__text">想法</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/sharing/">
+				
+				<span class="menu__text">分享</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/works/">
+				
+				<span class="menu__text">作品</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/resource/">
+				
+				<span class="menu__text">资源</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/timeline/">
+				
+				<span class="menu__text">时间线</span>
+				
+			</a>
+		</li>
+	</ul>
+</nav>
+
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<h1 class="post__title">把一台摔坏的手机改造成测试机</h1>
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
+	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg><span class="meta__text">赵裕(vimerzhao)</span>
+</div>
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2026-12-22T00:00:00Z">2026-12-22</time>
+	<time class="meta__text" datetime="2026-12-22T17:23:41&#43;08:00">(最后修改: 2026-12-22)</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/android/" rel="category">Android</a>
+	</span>
+</div></div>
+		</header>
+		
+    <span style="color:grey; font-size: 0.9em">本文约 4100 字，阅读需 9 分钟。</span>
+    <p/><div class="content post__content clearfix">
+			<blockquote>
+<p>write by ai</p>
+</blockquote>
+<h2 id="起因">起因</h2>
+<p>手里有一台华为 P30，很久之前摔过一次，摔得很彻底：屏幕内外屏全碎，玻璃渣掉了一地。</p>
+<p>买了一个屏幕总成，自己拆机把屏幕换了。换完之后屏幕正常了，但发现 WLAN 和蓝牙都打不开。</p>
+<p>我当时的判断是：摔的时候把 WiFi 芯片摔坏了。</p>
+<p>这台机器屏幕是好的、性能也还够用，本着物尽其用的原则和极客精神，就想能不能把它救回来。</p>
+<p>WiFi 坏了+不想插 SIM 卡，如何解决？改用 USB 把电脑的网络转发给手机。</p>
+<p>整个过程由 AI 协助排查和执行，这篇文章是这次排查的完整记录。文中会明确区分哪些是实测确认的事实，哪些只是推断。</p>
+<h2 id="设备信息">设备信息</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>型号</td>
+<td>华为 P30（ELE-AL00）</td>
+</tr>
+<tr>
+<td>系统</td>
+<td>Android 10 / EMUI 10.1.0.162</td>
+</tr>
+<tr>
+<td>序列号</td>
+<td><code>8KE5T19926021395</code></td>
+</tr>
+<tr>
+<td>WiFi 方案</td>
+<td>Broadcom BCM4359（bcm43596），走 SDIO 总线</td>
+</tr>
+</tbody>
+</table>
+<h2 id="第一步确认-wifi-到底是怎么坏的">第一步：确认 WiFi 到底是怎么坏的</h2>
+<h3 id="表面现象">表面现象</h3>
+<p>点 WiFi 开关，开关会动一下然后自己弹回去，或者干脆变灰点不动。蓝牙同理，一直处于打开又崩溃的循环。</p>
+<h3 id="从系统内部看到的失败链路">从系统内部看到的失败链路</h3>
+<p>用 adb 连上之后实时复现一次开 WiFi，抓到完整的失败过程：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>13:18:38.370  WifiActiveModeWarden: Switching to ScanOnlyMode
+</span></span><span style="display:flex;"><span>13:18:38.376  E: Cannot open /proc/device-tree/bcm_wifi/wifi_fw_name: No such file or directory
+</span></span><span style="display:flex;"><span>13:18:48.394  E WifiHAL: Timed out waiting on Driver ready ...
+</span></span><span style="display:flex;"><span>13:18:48.394  E vendor.huawei.hardware.wifi@1.2-service: Failed to start legacy HAL: TIMED_OUT
+</span></span><span style="display:flex;"><span>13:18:48.395  E WifiVendorHal: Failed to create STA iface
+</span></span><span style="display:flex;"><span>13:18:48.398  WifiActiveModeWarden: ScanOnlyMode failed, return to WifiDisabledState
+</span></span></code></pre></div><p>上层服务把开关打开了，HAL 在等内核驱动就绪，等了整整 10 秒超时，然后放弃，回落到禁用状态。</p>
+<h3 id="三条关键证据">三条关键证据</h3>
+<p><strong>证据一：SDIO 总线上没有任何设备。</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>adb shell ls /sys/bus/sdio/devices/     <span style="color:#75715e"># 空</span>
+</span></span><span style="display:flex;"><span>adb shell ls /sys/class/net/            <span style="color:#75715e"># 没有 wlan0</span>
+</span></span><span style="display:flex;"><span>adb shell ls /sys/module/ | grep bcm    <span style="color:#75715e"># bcmdhd、bcm_gps_tty</span>
+</span></span></code></pre></div><p><code>bcmdhd</code> 驱动模块是加载了的，但 SDIO 总线上一颗设备都探测不到。驱动在等一颗它永远看不到的芯片。</p>
+<p><strong>证据二：设备树里的 WiFi 节点不存在。</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>Cannot open /proc/device-tree/bcm_wifi/wifi_fw_name: No such file or directory
+</span></span></code></pre></div><p>这说明问题出在比驱动更早的阶段：内核启动时就没认为这里有一颗 BCM4359。</p>
+<p><strong>证据三：蓝牙也在崩，而且 MAC 地址读不出来。</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>Bluetooth Status
+</span></span><span style="display:flex;"><span>  enabled: false
+</span></span><span style="display:flex;"><span>  state: BLE_TURNING_ON
+</span></span><span style="display:flex;"><span>  address:                      # 空的
+</span></span><span style="display:flex;"><span>Enable log:
+</span></span><span style="display:flex;"><span>  13:18:29  Enabled  due to RESTARTED by android
+</span></span><span style="display:flex;"><span>  13:18:36  Disabled due to CRASH by android
+</span></span><span style="display:flex;"><span>  13:18:41  Disabled due to CRASH by android
+</span></span><span style="display:flex;"><span>  13:18:48  Disabled due to CRASH by android
+</span></span><span style="display:flex;"><span>  13:18:51  Disabled due to CRASH by android
+</span></span></code></pre></div><p>另外 <code>init.svc.macaddr</code> 这个读取 WiFi MAC 的 init 服务状态是 <code>stopped</code>，说明连 MAC 都没读出来。</p>
+<h2 id="第二步为什么会坏">第二步：为什么会坏</h2>
+<p>我一开始认为是摔的。另外屏幕是我自己动手换的，而且过程比较暴力，所以也可能是换屏时弄坏的。</p>
+<p><strong>这两个原因我无法从技术证据上区分。</strong> 只能列出可能性并排序，供后续判断参考。</p>
+<h3 id="最可能的三个原因">最可能的三个原因</h3>
+<p><strong>一、换屏时排线或连接器损伤（可能性最高）</strong></p>
+<p>换屏要拆电池、断开主板上的多根排线。P30 的 WiFi 芯片和天线在主板上靠近边框的位置，天线触点是压在主板上的弹片，不是焊接的。拆装时如果排线被拉伤、插座被撬松，或者屏幕排线压到 WiFi 区域的元件，就会出现设备树节点缺失、SDIO 探测不到设备这种连芯片都没被识别的表现。</p>
+<p><strong>二、芯片虚焊（可能性次之）</strong></p>
+<p>摔落加拆机受热，两者叠加。SDIO 是高速并行总线，焊点开裂会导致枚举阶段就失败，这和 SDIO 设备列表为空完全吻合。摔过之后如果又用热风枪或长时间加热换屏，焊点热疲劳的风险会明显上升。</p>
+<p><strong>三、供电轨异常（可能性第三）</strong></p>
+<p>给 WiFi 芯片供电的 PMIC 某路 LDO 输出异常，或者外围去耦电容失效。仍然是可能的，但如果只是供电问题，通常芯片会被识别到但固件加载失败；现在是 SDIO 上完全没有设备，更像是总线层而不是供电层。</p>
+<h3 id="排在后面的原因">排在后面的原因</h3>
+<p><strong>进液腐蚀</strong>：摔坏屏幕后如果继续使用，湿气可能从破损的屏幕缝隙进去。这条无法从日志判断。</p>
+<p><strong>芯片本体损坏</strong>：可能性最低。<code>Timed out waiting on Driver ready</code> 这种等了很久的痕迹说明主控确实在等一颗芯片，如果芯片完全不上电，连这个等待都不会有。</p>
+<h3 id="怎么判断是摔的还是换屏弄的">怎么判断是摔的还是换屏弄的</h3>
+<p>关键看时间线：WiFi 是摔之后立刻坏，还是换屏之后才坏。</p>
+<ul>
+<li>摔完当时 WiFi 还能用，换屏之后才打不开 → 换屏引入的损伤可能性最大。</li>
+<li>摔完 WiFi 就已经不稳或打不开，换屏只是让它彻底坏掉 → 根源在摔落。</li>
+</ul>
+<p>另外蓝牙和 WiFi 是两颗不同的芯片（华为的蓝牙挂 UART，模块是 <code>hci_uart</code>），同时失效更像是共用的供电或主板层物理损伤，而不是单颗芯片的问题。</p>
+<h3 id="关于修复">关于修复</h3>
+<p>这里要泼点冷水：这类故障基本修不好，或者说维修性价比很低。</p>
+<p>P30 是 2019 年的机型，WiFi 芯片是 BGA 封装在主板上，SDIO 走线在主板内层，维修要做主板级诊断加可能的飞线或重植芯片，普通换屏店做不了。而 P30 的主板价格已经接近整机残值。</p>
+<p>所以实际方向是绕过去，不是修。</p>
+<h2 id="第三步让手机能上网">第三步：让手机能上网</h2>
+<h3 id="方案选择">方案选择</h3>
+<p>WiFi 坏蓝牙也坏，SIM 卡不打算插，那么剩下的通路只有 USB。用 gnirehtet 做反向代理：电脑把网络通过 USB 转发给手机，手机上装一个 APK 接收。</p>
+<p>这条路完全不依赖手机的 WiFi 芯片，也不需要 SIM 卡。</p>
+<h3 id="关键前提adb-必须先通">关键前提：ADB 必须先通</h3>
+<p><strong>ADB 是整条链路的入口。</strong> gnirehtet 的工作方式是电脑端 relay 监听本地端口，通过 <code>adb reverse</code> 把手机的流量隧道接到这个端口上。没有 ADB，relay 起来了也接不到手机。</p>
+<h3 id="type-c-接口积灰导致-adb-一直不识别">Type-C 接口积灰导致 ADB 一直不识别</h3>
+<p>这是本次排查第一个卡住的地方。</p>
+<p>一开始插上数据线，手机只能充电，ADB 完全不识别。数据线没问题（同一根线连别的手机正常），驱动也正常。</p>
+<p>排查时先扫了 Windows 的设备枚举状态：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>Get-PnpDevice -PresentOnly | Where-Object { $_.InstanceId <span style="color:#f92672">-like</span> <span style="color:#e6db74">&#39;USB\*&#39;</span> }
+</span></span></code></pre></div><p>结果是完全没有任何新设备出现。</p>
+<p><strong>这个完全没反应是关键信息</strong>：如果手机能被识别成未知设备或带感叹号的条目，说明 D+/D- 数据线是通的，问题在驱动或授权；如果设备管理器里什么都不新增，说明主机根本没收到设备描述符，枚举都没开始。</p>
+<p>当时用 <code>adb devices</code> 只能看到另一台魅族，手机这边毫无痕迹。</p>
+<p>最后是<strong>用针清理了 Type-C 接口里的灰尘和杂质</strong>（这台手机之前是给我爸在用的），重新插上就识别了：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>USB Composite Device    USB\VID_12D1&amp;PID_107E\8KE5T19926021395
+</span></span><span style="display:flex;"><span>  MI_00  ELE-AL00      MTP
+</span></span><span style="display:flex;"><span>  MI_01  USB 大容量存储（虚拟光驱）
+</span></span></code></pre></div><p>Type-C 的充电只用到 VBUS 和 GND，枚举要用 D+/D-。</p>
+<p>接口里积灰导致数据触点接触不良，但充电触点还是通的，所以表现为能充电、不能传数据。</p>
+<h3 id="打开-usb-调试">打开 USB 调试</h3>
+<p>清完接口后 <code>adb devices</code> 还是看不到 P30，因为它的 USB 调试没开。判断依据是它只枚举出 MTP 和大容量存储两个接口，没有 ADB 接口。</p>
+<p>在手机上打开开发者选项里的 USB 调试并授权后：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>List of devices attached
+</span></span><span style="display:flex;"><span>710MZBRH22HYH       device product:meizu_MA5 model:M_A5
+</span></span><span style="display:flex;"><span>8KE5T19926021395    device product:ELE-AL00 model:ELE_AL00 device:HWELE
+</span></span></code></pre></div><h3 id="配置-gnirehtet">配置 gnirehtet</h3>
+<p>安装位置 <code>C:\Users\vimerzhao\install\gnirehtet-rust-win64-v2.5.1\gnirehtet-rust-win64\</code>，目录里自带 <code>adb.exe</code>、<code>AdbWinApi.dll</code>、<code>AdbWinUsbApi.dll</code> 和 <code>gnirehtet.apk</code>，可以独立运行。</p>
+<p>最终脚本 <code>gnirehtet-run.cmd</code>：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bat" data-lang="bat"><span style="display:flex;"><span>@<span style="color:#66d9ef">echo</span> off
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">cd</span> /d C:\Users\vimerzhao\install\gnirehtet-rust-win64-v2.5.1\gnirehtet-rust-win64
+</span></span><span style="display:flex;"><span>gnirehtet.exe run 8KE5T19926021395 -d &lt;内网DNS1&gt;,&lt;内网DNS2&gt;
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">pause</span>
+</span></span></code></pre></div><p>几个要点：</p>
+<ul>
+<li><strong>必须指定序列号</strong> <code>8KE5T19926021395</code>。机器上同时挂着两台设备时不指定会报错。</li>
+<li><strong><code>cd /d</code> 不能省</strong>，gnirehtet 要在同目录下找自带的 adb 和 DLL。</li>
+<li><code>-d</code> 指定 DNS，这里填的是内网 DNS，原因见下一节。</li>
+<li><code>run</code> 是阻塞式的，窗口要一直开着。手机重启后要重新跑脚本，因为客户端是手机上的 Service，不会自己起来。</li>
+<li>只是拔线再插回去不用重启脚本，执行 <code>gnirehtet.exe tunnel 8KE5T19926021395</code> 重建隧道即可。</li>
+</ul>
+<h2 id="第四步配置网络时踩的坑">第四步：配置网络时踩的坑</h2>
+<p>这部分是本次排查花时间最多的地方，走了两轮弯路。</p>
+<h3 id="坑一公网-dns-的-udp-出不去">坑一：公网 DNS 的 UDP 出不去</h3>
+<p>第一次启动后，手机能连上 relay（tun0 有流量、VPN 状态是 VALIDATED），但浏览器报网络错误。</p>
+<p>在主机上直接测 DNS，发现规律很清楚：</p>
+<table>
+<thead>
+<tr>
+<th>DNS 服务器</th>
+<th>UDP 查询</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8.8.8.8</td>
+<td>超时</td>
+</tr>
+<tr>
+<td>223.5.5.5</td>
+<td>超时</td>
+</tr>
+<tr>
+<td>180.76.76.76</td>
+<td>超时</td>
+</tr>
+<tr>
+<td>10.x.x.23（内网 DNS 1）</td>
+<td>正常</td>
+</tr>
+<tr>
+<td>10.x.x.22（内网 DNS 2）</td>
+<td>正常</td>
+</tr>
+<tr>
+<td>10.x.x.21（内网 DNS 3）</td>
+<td>正常</td>
+</tr>
+</tbody>
+</table>
+<p>TCP 是全通的（<code>Test-NetConnection</code> 到 223.5.5.5:53 和百度 443 都成功），只有出站 UDP 53 到公网被拦。这是典型的企业内网策略：只允许走内网 DNS。</p>
+<p>gnirehtet 默认把手机 DNS 指向 8.8.8.8，那些请求经 relay 转发到主机再出站时被丢弃。<strong>所以 <code>-d</code> 必须填内网 DNS。</strong></p>
+<p>表格里的内网地址已脱敏，实际使用时替换成所在网络可用的 DNS。</p>
+<p>验证内网 DNS 能解析：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>www.baidu.com          → 183.2.172.177
+</span></span><span style="display:flex;"><span>www.qq.com             → 183.60.118.213
+</span></span><span style="display:flex;"><span>api.cloud.huawei.com   → 121.36.118.244
+</span></span></code></pre></div><h3 id="坑二改完-dns-看起来没变好">坑二：改完 DNS 看起来没变好</h3>
+<p>换成内网 DNS 后，tun0 流量确实涨了（收包从 100 涨到 3162），手机日志里的 <code>UnknownHostException</code> 也消失了。但浏览器<strong>还是</strong>打不开网页。</p>
+<p>原因是浏览器对域名解析失败和 TLS 握手失败都显示网络错误，看起来一模一样。实际上卡点已经前进了一层。</p>
+<h3 id="坑三真正的原因系统时间错了-6-年">坑三：真正的原因——系统时间错了 6 年</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>手机时间：Mon Jul 13 13:41:34 CST 2020
+</span></span><span style="display:flex;"><span>电脑时间：2026-12-22 16:13:05 +08:00
+</span></span></code></pre></div><p>手机日志里的直接证据：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>E SecureX509TrustManager: checkServerTrusted error:
+</span></span><span style="display:flex;"><span>  java.security.cert.CertPathValidatorException:
+</span></span><span style="display:flex;"><span>  Trust anchor for certification path not found.
+</span></span><span style="display:flex;"><span>E SecureX509TrustManager: root ca issuer: CN=GlobalSign, O=GlobalSign,
+</span></span><span style="display:flex;"><span>  OU=GlobalSign Root CA - R3
+</span></span></code></pre></div><p>手机在 2020 年的时间点上，证书链校验过不去。</p>
+<p>这是一个自锁循环：没有网络 → NTP 无法校时 → 时间错误 → HTTPS 证书验证失败 → 实际上用不了网络。日志里能看到系统一直在尝试但失败：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>D SntpClient: request time failed: java.net.UnknownHostException:
+</span></span><span style="display:flex;"><span>  Unable to resolve host &#34;ntp.neu6.edu.cn&#34;
+</span></span></code></pre></div><h3 id="修正时间">修正时间</h3>
+<p>用 <code>adb shell</code> 直接改时间是不行的，shell 是 <code>uid=2000</code>，没有权限：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>$ toybox date 122216142026.00
+</span></span><span style="display:flex;"><span>Tue Dec 22 16:14:00 CST 2026
+</span></span><span style="display:flex;"><span>date: cannot set date: Operation not permitted
+</span></span></code></pre></div><p>也没有 root（<code>ro.debuggable=0</code>，无 su）。可用的办法是 <code>cmd alarm</code>：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>$ms = [<span style="color:#66d9ef">int64</span>]((Get-Date).ToUniversalTime() - [<span style="color:#66d9ef">datetime</span>]::Parse(<span style="color:#e6db74">&#39;1970-01-01T00:00:00Z&#39;</span>).ToUniversalTime()).TotalMilliseconds
+</span></span><span style="display:flex;"><span>adb -s 8KE5T19926021395 shell <span style="color:#e6db74">&#34;cmd alarm set-time </span>$ms<span style="color:#e6db74">&#34;</span>
+</span></span></code></pre></div><p><strong>这里我犯过一次错</strong>：<code>set-time</code> 要的是毫秒，第一次传了秒，手机时间被设成了 1970 年 1 月 22 日。用正确的毫秒值修正后才对齐。</p>
+<p>改完之后证书报错全部消失，百度首页正常加载，地址栏显示 HTTPS 锁标。</p>
+<h3 id="时间可能再次漂移">时间可能再次漂移</h3>
+<p><code>auto_time</code> 是开着的，但手机没有网络时无法 NTP 校时。只要 gnirehtet 一直开着就没事；断网后时间又错了的话，重新执行上面那段 PowerShell 即可。</p>
+<p>另外系统根证书库是 2020 年的版本，这 6 年间新增的 CA 手机上没有，个别新站点可能仍打不开。主流站点实测正常。</p>
+<h2 id="最终结果">最终结果</h2>
+<p>这台本该摔进垃圾桶的机器，换了屏幕、WiFi 蓝牙依然坏着，但现在能正常上网、能用 adb 操作，作为测试机是够用的：</p>
+<ul>
+<li>屏幕正常，触摸可用</li>
+<li>通过 USB + gnirehtet 联网，实测 tun0 收 467MB / 61766 包</li>
+<li>ADB 正常连接，可用 scrcpy 投屏操作</li>
+<li>系统时间已对齐</li>
+</ul>
+<p>代价是必须一直连着数据线，而且电脑上那个 gnirehtet 窗口要一直开着。WiFi 芯片的问题没有修，也不打算修。</p>
+<h2 id="小结">小结</h2>
+<p>几个值得记住的点：</p>
+<p><strong>完全不枚举和枚举了但认不出是两回事。</strong> 前者说明链路停在最底层，驱动和授权都还没轮到；后者才轮到驱动和授权问题。这次清灰解决的就是前者。</p>
+<p><strong>多个症状同时出现时，优先怀疑共同原因。</strong> WiFi 和蓝牙是两颗不同的芯片，同时失效指向主板层损伤而非单颗芯片。</p>
+<p><strong>失败日志里的等待超时是有信息量的。</strong> 它说明主控在等一个永远不来的信号，这比完全没反应更像是供电、总线或焊点问题，而不是芯片彻底烧毁。</p>
+<p><strong>浏览器显示网络错误涵盖了很多种故障。</strong> 这次是 DNS 不通和 TLS 握手失败两种，表现完全一样。得看日志才能区分。</p>
+<p><strong>企业内网环境下，出站 UDP 53 常常被拦。</strong> 用内网 DNS 是必要的。</p>
+<p><strong>系统时间错误会让 HTTPS 全面失效。</strong> 长期不联网的设备很容易掉进这个自锁循环。</p>
+
+		</div>
+    <span id="wc" style="color:grey; font-size: 0.9em">总阅读量<span id="busuanzi_value_page_pv"></span>次。</span>
+    <p></p>
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/android/" rel="tag">Android</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/%E8%B0%83%E8%AF%95/" rel="tag">调试</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="/tags/%E7%BD%91%E7%BB%9C/" rel="tag">网络</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+	</article>
+</main>
+
+
+<div class="authorbox clearfix">
+	<figure class="authorbox__avatar">
+		<img alt="赵裕(vimerzhao) avatar" src="/img/wechat_public.jpeg" class="avatar" height="90" width="90">
+	</figure>
+	<div class="authorbox__header">
+		<span class="authorbox__name">关于 赵裕(vimerzhao)</span>
+	</div>
+	<div class="authorbox__description">
+		🔥 爱折腾的程序员、《Flutter内核源码剖析》作者。 <br>  👈  微信公众号：<b>赵裕</b>（记录所学、所思、所行），欢迎扫码关注。
+	</div>
+</div>
+
+
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="/articles/ima-markdown-image-reference-rules/" rel="prev">
+			<span class="pager__subtitle">«&thinsp;上一篇</span>
+			<p class="pager__title">IMA 笔记中 Markdown 图片引用的两条隐含规则</p>
+		</a>
+	</div>
+</nav>
+
+<script src="https://utteranc.es/client.js"
+  repo="vimerzhao/vimerzhao.github.io"
+        issue-term="pathname"
+        theme="github-light"
+        crossorigin="anonymous"
+        async>
+</script>
+
+
+			</div>
+			<aside class="sidebar"><div class="widget-search widget">
+	<form class="widget-search__form" role="search" method="get" action="https://google.com/search">
+		<label>
+			<input class="widget-search__field" type="search" placeholder="搜索…" value="" name="q" aria-label="搜索…">
+		</label>
+		<input class="widget-search__submit" type="submit" value="Search">
+		<input type="hidden" name="sitesearch" value="https://vimerzhao.top/">
+	</form>
+</div>
+<div class="widget-recent widget">
+	<h4 class="widget__title">近期文章</h4>
+	<div class="widget__content">
+		<ul class="widget__list">
+			<li class="widget__item"><a class="widget__link" href="/articles/revive-a-broken-huawei-p30-as-test-device/">把一台摔坏的手机改造成测试机</a></li>
+			<li class="widget__item"><a class="widget__link" href="/articles/ima-markdown-image-reference-rules/">IMA 笔记中 Markdown 图片引用的两条隐含规则</a></li>
+			<li class="widget__item"><a class="widget__link" href="/articles/2026-first-chromium-contribution-oopif-touch/">从一次 OOPIF Touch Bug 到 Chromium 合入：我的首次上游协作复盘</a></li>
+			<li class="widget__item"><a class="widget__link" href="/articles/2026-first-research-on-openclaw/">初探OpenClaw</a></li>
+			<li class="widget__item"><a class="widget__link" href="/articles/2025-retrospective-and-some-thoughts/">2025年回顾及后面的一些想法</a></li>
+		</ul>
+	</div>
+</div>
+<div class="widget-categories widget">
+	<h4 class="widget__title">分类</h4>
+	<div class="widget__content">
+		<ul class="widget__list">
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/android/">Android</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">45</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/flutter/">Flutter</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">10</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%95%B0%E6%8D%AE/">人工智能与数据</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">19</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8E-web/">浏览器与 Web</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">16</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E7%94%9F%E6%B4%BB%E4%B8%8E%E9%9A%8F%E7%AC%94/">生活与随笔</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">19</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/">算法与数据结构</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">67</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B7%A5%E5%85%B7/">系统与工具</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">95</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/">编程语言</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">36</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E8%81%8C%E4%B8%9A%E4%B8%8E%E6%88%90%E9%95%BF/">职业与成长</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">27</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E8%AF%BB%E4%B9%A6%E4%B8%8E%E6%80%9D%E8%80%83/">读书与思考</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">32</span>
+				</li>
+			<li class="widget__item">
+				<a class="widget__link" href="/categories/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/">软件工程</a>&nbsp;
+				<span class="widget__counter widget__counter--bubble">27</span>
+				</li>
+		</ul>
+	</div>
+</div>
+<div class="widget-taglist widget">
+	<h4 class="widget__title">标签</h4>
+	<div class="widget__content">
+		<a class="widget-taglist__link widget__link btn" href="/tags/android/" title="Android">Android (12)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/bug/" title="Bug">Bug (41)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/c/" title="C">C (44)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/c&#43;&#43;/" title="C&#43;&#43;">C&#43;&#43; (7)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/chromium/" title="Chromium">Chromium (3)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/cmake/" title="CMake">CMake (6)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/flutter/" title="Flutter">Flutter (1)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/git/" title="Git">Git (12)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/gradle/" title="Gradle">Gradle (1)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/java/" title="Java">Java (16)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/javascript/" title="JavaScript">JavaScript (1)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/linux/" title="Linux">Linux (29)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/lisp/" title="Lisp">Lisp (3)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/macos/" title="MacOS">MacOS (4)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/matlab/" title="MATLAB">MATLAB (15)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/python/" title="Python">Python (1)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/skia/" title="Skia">Skia (2)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/vcpkg/" title="Vcpkg">Vcpkg (4)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/vim/" title="Vim">Vim (10)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/virtualbox/" title="VirtualBox">VirtualBox (8)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/vscode/" title="VSCode">VSCode (4)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/webkit/" title="WebKit">WebKit (7)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/windows/" title="Windows">Windows (16)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/" title="人工智能">人工智能 (7)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E5%81%A5%E5%BA%B7/" title="健康">健康 (3)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E5%86%99%E4%BD%9C%E4%B8%8E%E8%A1%A8%E8%BE%BE/" title="写作与表达">写作与表达 (13)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/" title="工程实践">工程实践 (14)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/" title="年度总结">年度总结 (4)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/" title="性能优化">性能优化 (12)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/" title="数据分析">数据分析 (8)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" title="数据结构">数据结构 (40)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E6%9E%84%E5%BB%BA/" title="构建">构建 (22)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90/" title="源码分析">源码分析 (8)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E7%83%AD%E4%BF%AE%E5%A4%8D/" title="热修复">热修复 (7)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E7%AE%97%E6%B3%95/" title="算法">算法 (65)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E7%BD%91%E7%BB%9C/" title="网络">网络 (14)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E8%81%8C%E4%B8%9A%E5%8F%91%E5%B1%95/" title="职业发展">职业发展 (5)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E8%AF%BB%E4%B9%A6/" title="读书">读书 (19)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E8%B0%83%E8%AF%95/" title="调试">调试 (19)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E8%B7%A8%E5%B9%B3%E5%8F%B0/" title="跨平台">跨平台 (2)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E9%9A%8F%E7%AC%94/" title="随笔">随笔 (15)</a>
+		<a class="widget-taglist__link widget__link btn" href="/tags/%E9%9D%A2%E8%AF%95/" title="面试">面试 (6)</a>
+	</div>
+</div>
+<div class="widget-social widget">
+	<h4 class="widget-social__title widget__title">社交</h4>
+	<div class="widget-social__content widget__content">
+		<div class="widget-social__item widget__item">
+			<a class="widget-social__link widget__link btn" title="GitHub" rel="noopener noreferrer" href="https://github.com/vimerzhao" target="_blank">
+				<svg class="widget-social__link-icon icon icon-github" width="24" height="24" viewBox="0 0 384 374"><path d="m192 0c-106.1 0-192 85.8-192 191.7 0 84.7 55 156.6 131.3 181.9 9.6 1.8 13.1-4.2 13.1-9.2 0-4.6-.2-16.6-.3-32.6-53.4 11.6-64.7-25.7-64.7-25.7-8.7-22.1-21.3-28-21.3-28-17.4-11.9 1.3-11.6 1.3-11.6 19.3 1.4 29.4 19.8 29.4 19.8 17.1 29.3 44.9 20.8 55.9 15.9 1.7-12.4 6.7-20.8 12.2-25.6-42.6-4.8-87.5-21.3-87.5-94.8 0-20.9 7.5-38 19.8-51.4-2-4.9-8.6-24.3 1.9-50.7 0 0 16.1-5.2 52.8 19.7 15.3-4.2 31.7-6.4 48.1-6.5 16.3.1 32.7 2.2 48.1 6.5 36.7-24.8 52.8-19.7 52.8-19.7 10.5 26.4 3.9 45.9 1.9 50.7 12.3 13.4 19.7 30.5 19.7 51.4 0 73.7-44.9 89.9-87.7 94.6 6.9 5.9 13 17.6 13 35.5 0 25.6-.2 46.3-.2 52.6 0 5.1 3.5 11.1 13.2 9.2 76.2-25.5 131.2-97.3 131.2-182 0-105.9-86-191.7-192-191.7z"/></svg>
+				<span>GitHub</span>
+			</a>
+		</div>
+
+		
+	</div>
+</div>
+</aside>
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2026 赵裕的博客.
+			<span class="footer__copyright-credits">基于 <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> 引擎和 <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> 主题</span>
+		</div>
+    <span>
+      <span id="busuanzi_container_site_pv">
+        本站访问量：<span id="busuanzi_value_site_pv"></span>次，
+      </span>
+      <span id="busuanzi_container_site_uv">
+        您是本站第 <span id="busuanzi_value_site_uv"></span> 位访问者
+      </span>
+    </span>
+  </div>
+  
+  <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  
+  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?5f402244ea199b9952086dd1313a204d";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(hm, s);
+    })();
+  </script>
+</footer>
+
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

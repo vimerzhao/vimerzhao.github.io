@@ -6,8 +6,15 @@
     <description>Recent content in Android on 赵裕的博客</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 02 Aug 2026 13:34:18 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:23:41 +0800</lastBuildDate>
     <atom:link href="https://vimerzhao.top/tags/android/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>把一台摔坏的手机改造成测试机</title>
+      <link>https://vimerzhao.top/articles/revive-a-broken-huawei-p30-as-test-device/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://vimerzhao.top/articles/revive-a-broken-huawei-p30-as-test-device/</guid>
+      <description>write by ai 起因 手里有一台华为 P30，很久之前摔过一次，摔得很彻底：屏幕内外屏全碎，玻璃渣掉了一地。 买了一个屏幕总成，自己拆机把屏幕换了。换完之后屏幕正常了，但发现 WLAN 和蓝牙都打不开。 我当时的判断是：摔的时候</description>
+    </item>
     <item>
       <title>编译wpe-webkit-android的问题记录</title>
       <link>https://vimerzhao.top/articles/process-of-build-wpe-webkit-android/</link>
