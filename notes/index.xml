@@ -9,6 +9,13 @@
     <atom:link href="https://vimerzhao.top/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
+      <link>https://vimerzhao.top/notes/2026-12-30-153804/</link>
+      <pubDate>Wed, 30 Dec 2026 15:38:04 +0800</pubDate>
+      <guid>https://vimerzhao.top/notes/2026-12-30-153804/</guid>
+      <description>&lt;p&gt;昨天做了一个分享: &lt;a href=&#34;https://vimerzhao.top/talks/gui-use-principles-practice-and-challenges/&#34;&gt;GUI-Use：原理、实践与挑战&lt;/a&gt;&#xA;为了这个分享，之前也零零碎碎准备了很久。分享之外，还想记录几点想法:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;人和AI协作生产PPT的尝试，在这个分享里面又实践出了不少经验。总体来说，有了AI之后，所有的问题最终可能都会收敛成两个问题：一个是如何形成深刻的认识，而不是去学习已经存在的经验（AI擅长），另外一个是工程化的问题（如何约束一个开放的任务按照自己预期的路径执行）。&lt;/li&gt;&#xA;&lt;li&gt;这个分享的内容非常多，但我还是浮光掠影地在一个半小时内讲完了。总体来说，我觉得内容是非常有深度的，但讲得可能不怎么样。因为真的去准备一个高质量的分享，还是需要投入大量的时间精力，目前手头事情比较多。&lt;/li&gt;&#xA;&lt;li&gt;未来的趋势只可能是信息越来越多，越来越爆炸，作为一个个体的人如何去适应？我觉得核心是做减法：在纷繁复杂的信息中看透问题的本质和发展的规律，沉淀出可以复用、可以不断生长的经验和审美，然后创造有价值的东西。&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://vimerzhao.top/notes/2026-12-16-162343/</link>
       <pubDate>Wed, 16 Dec 2026 16:23:43 +0800</pubDate>
       <guid>https://vimerzhao.top/notes/2026-12-16-162343/</guid>
