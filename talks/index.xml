@@ -6,8 +6,15 @@
     <description>Recent content in Talks on 赵裕的博客</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 01 Apr 2023 16:55:30 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:25:13 +0800</lastBuildDate>
     <atom:link href="https://vimerzhao.top/talks/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GUI-Use：原理、实践与挑战</title>
+      <link>https://vimerzhao.top/talks/gui-use-principles-practice-and-challenges/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://vimerzhao.top/talks/gui-use-principles-practice-and-challenges/</guid>
+      <description> </description>
+    </item>
     <item>
       <title>Flutter设计、实现与演进</title>
       <link>https://vimerzhao.top/talks/flutter-design-impl-evolution/</link>
